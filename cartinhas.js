@@ -2,7 +2,6 @@
 // CARTINHAS DA ABA "MOTIVOS" 💌
 // =========================================================
 // Cada item abaixo vira um envelope numerado na página.
-// Todos os textos são do namorado falando para a namorada.
 // Para editar, troque somente o que está entre as aspas em
 // "titulo" e em "texto". Pode usar acentos, emojis e escrever
 // quantas frases quiser (o texto rola dentro da cartinha).
